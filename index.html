@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1 id="title">
+        Customer Feedback
+    </h1>
+    <p id="description">
+        We’d love your feedback! Your input helps us improve our products and services to serve you better.
+    </p>
+    <form id="survey-form">
+        <label for="name" id="name-label">Enter your full name:
+            <input type="text" id="name" placeholder="First and Last Name" required>
+        </label>
+        <label for="email" id="email-label">Enter your email address:
+            <input type="email" id="email" required placeholder="example@email.com">
+        </label>
+        <label for="number" id="number-label">Enter your age(optional):
+            <input type="number" id="number" min=13 max=100 placeholder="between 13 - 100">
+        </label>
+        <label for="dropdown">
+            How often do you use our product(s)?
+            <select id="dropdown">
+                <option>(no time)</option>
+                <option>Daily</option>
+                <option>Weekly</option>
+                <option>Monthly</option>
+                <option>Rarely</option>
+                <option>First Time</option>
+            </select>
+        </label>
+        <fieldset>
+            <legend>How satisfied are you?</legend>
+            <label for="very-satisfied">
+                <input id="very-satisfied" type="radio" name="satisfaction" class="inline" value="very satisfied">
+                Very Satisfied
+            </label>
+            <label for="satisfied">
+                <input id="satisfied" type="radio" name="satisfaction" class="inline" value="satisfied">
+                Satisfied
+            </label>
+            <label for="neutral">
+                <input id="neutral" type="radio" name="satisfaction" class="inline" checked value="neutral">
+                Neutral
+            </label>
+            <label for="unsatisfied">
+                <input id="unsatisfied" type="radio" name="satisfaction" class="inline" value="unsatisfied">
+                Unsatisfied
+            </label>
+            <label for="very-unsatisfied">
+                <input id="very-unsatisfied" type="radio" name="satisfaction" class="inline" value="very unsatisfied">
+                Very Unsatisfied
+            </label>
+        </fieldset>
+        <fieldset>
+            <legend>Which product did you use?</legend>
+            <label for="Product-A">
+                <input type="checkbox" name="product" id="Product-A" value="Product A" class="inline"> Product A
+            </label>
+            <label for="Product-B">
+                <input type="checkbox" name="product" id="Product-B" value="Product B" class="inline"> Product B
+            </label>
+            <label for="Product-C">
+                <input type="checkbox" name="product" id="Product-C" value="Product C" class="inline"> Product C
+            </label>
+            <label for="Product-D">
+                <input type="checkbox" name="product" id="Product-D" value="Product D" class="inline"> Product D
+            </label>
+            <label for="Product-E">
+                <input type="checkbox" name="product" id="Product-E" value="Product E" class="inline"> Product E
+            </label>
+            <label for="Product-F">
+                <input type="checkbox" name="product" id="Product-F" value="Product F" class="inline"> Product F
+            </label>
+        </fieldset>
+        <label for="textarea" class="textarea">Add additional comments
+            <textarea id="textarea"></textarea>
+        </label>
+        <input type="submit" id="submit" value="Submit">
+
+    </form>
+</body>
+
+</html>
